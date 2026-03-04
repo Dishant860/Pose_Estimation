@@ -16,11 +16,9 @@ In this github repository, the reader can find the following folders:
 ## Hamiltonian Neural Network
 This folder contains the following subfolders.
 ## First Version
-The network implementation can be found in 'hamiltonian_network_1.py', when the code is executed, it trains the HNN.
-If you don't want to train the network, 'test_hnn_model.py' can be used to propagate some initial conditions that must be inserted in the
-command line, together with the file containing the HNN's weights, 'hnn_model.pt'.
-A deeper explanation on how 'hamiltonian_network_1.py' and 'test_hnn_model.py' work and how to run them on the command line, can be found
-in the README.md
+- 'hamiltonian_network_1.py' is the file where the HNN implementation can be found, when the code is executed, it trains the HNN.
+- 'test_hnn_model.py' can be used to propagate some initial conditions to test the HNN without doing the whole training first. The initial conditions must be inserted in the command line, together with the file containing the HNN's weights, 'hnn_model.pt'.
+- README.md, a deeper explanation on how 'hamiltonian_network_1.py' and 'test_hnn_model.py' work and how to run them on the command line
 The zipped subfolders 'propagated_dro_orbits.zip' and 'propagated_lyapunov_orbits.zip' contain the propagated orbits needed to train the network
 in 'hamiltonian_network_1.py'. To train it, choose only one of the folders and unzip it, the folder name needs to be added on the command line.
 
