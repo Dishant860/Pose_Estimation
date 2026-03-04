@@ -24,7 +24,7 @@ In the CR3BP, spacecraft trajectories can be either **periodic** (stable, repeat
 ## 🗂️ Project Structure
 
 ```
-FINAL_POSE_ESTIMATION_CODE_FILE/
+MLP_Models/
 │
 ├── dataset/
 │   ├── base_dataset/                               # Raw JPL orbit JSON files
