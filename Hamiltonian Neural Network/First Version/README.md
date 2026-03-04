@@ -168,7 +168,7 @@ print(dxdt.shape)  # torch.Size([32, 4])
 2. Moves model to device (CPU or GPU)
 3. For each epoch:
    - Iterate through batches
-   - Compute predicted derivatives: $\hat{\dot{z}} = \text{hnn\_time\_derivative}(z, \text{model})$
+   - Compute predicted derivatives
    - Compute MSE loss: $L = \|\hat{\dot{z}} - \dot{z}\|^2$
    - Backpropagate and update model weights with Adam optimizer
    - Report average loss every 10% of epochs
@@ -531,4 +531,5 @@ When using the `--plot` flag, three plots are generated and saved as `hnn_test_t
 1. **Trajectory in Rotating Frame**: Orbit around Earth (red star) and Moon (black star)
 2. **Trajectory in Inertial Frame**: Same orbit transformed to inertial reference frame
 3. **Jacobi Constant Error**: Logarithmic plot showing energy conservation over time
+
 
