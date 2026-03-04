@@ -73,7 +73,7 @@ MLP_Models/
 │   ├── merged_dataset_test_non_periodic_orbits.csv
 │   └── merged_dataset_test_periodic_orbits.csv
 │
-├── venv/                                           # Python virtual environment (do not modify)
+├
 ├── Orbital_Classifier.ipynb                        # ⭐ MAIN: Run Orbit Classifier
 ├── periodic_orbit_mapper.ipynb                     # ⭐ MAIN: Run Periodic Orbit Mapper
 ├── ReadMe.txt                                      # Original readme
@@ -170,23 +170,10 @@ Orbit              │
 
 ```bash
 git clone <your-repository-url>
-cd FINAL_POSE_ESTIMATION_CODE_FILE
+cd MLP_Models
 ```
 
-### 2. Set Up the Virtual Environment
-
-A `venv/` folder is already included in the project. You can activate it directly, or create a fresh one:
-
-**Activate the existing venv:**
-```bash
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-```
-
-**Or create a new virtual environment:**
+### 2. Create a new virtual environment:**
 ```bash
 python -m venv venv
 
