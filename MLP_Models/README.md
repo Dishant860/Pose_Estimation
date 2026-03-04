@@ -76,7 +76,7 @@ MLP_Models/
 ├
 ├── Orbital_Classifier.ipynb                        # ⭐ MAIN: Run Orbit Classifier
 ├── periodic_orbit_mapper.ipynb                     # ⭐ MAIN: Run Periodic Orbit Mapper
-├── ReadMe.txt                                      # Original readme
+├── ReadMe.txt                                      # Dedicated readme for MLP Models
 └── requirements.txt                                # Python dependencies
 ```
 
@@ -169,7 +169,7 @@ Orbit              │
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <This-repository-url>
 cd MLP_Models
 ```
 
@@ -196,23 +196,23 @@ After activating your virtual environment, register it as a Jupyter kernel so al
 
 ```bash
 pip install ipykernel
-python -m ipykernel install --user --name=venv --display-name "Python (FINAL_POSE_ESTIMATION)"
+python -m ipykernel install --user --name=venv --display-name "Python (MLP_Models)"
 ```
 
 Then in **every notebook**, go to:
 ```
-Kernel → Change Kernel → Select "Python (FINAL_POSE_ESTIMATION)"
+Kernel → Change Kernel → Select "Python (MLP_Models)"
 ```
 
 > ⚠️ Always make sure the kernel is set to your virtual environment before running any notebook. Using the wrong kernel (e.g. system Python) will cause missing module errors.
 
 ### 5. Verify Input / Output Paths
 
-All notebooks use **relative paths** based on the project root folder `FINAL_POSE_ESTIMATION_CODE_FILE/`. Make sure you open Jupyter from the project root:
+All notebooks use **relative paths** based on the project root folder `MLP_Models/`. Make sure you open Jupyter from the project root:
 
 ```bash
 # Navigate to project root first, then launch Jupyter
-cd FINAL_POSE_ESTIMATION_CODE_FILE
+cd MLP_Models
 jupyter notebook
 ```
 
@@ -241,7 +241,7 @@ You can directly use the pre-trained models on the test file without retraining 
 
 ```
 Open: Orbital_Classifier.ipynb
-Set Kernel: Python (FINAL_POSE_ESTIMATION)
+Set Kernel: Python (MLP_Models)
 Run All Cells
 ```
 
@@ -256,7 +256,7 @@ Run All Cells
 
 ```
 Open: periodic_orbit_mapper.ipynb
-Set Kernel: Python (FINAL_POSE_ESTIMATION)
+Set Kernel: Python (MLP_Models)
 Run All Cells
 ```
 
@@ -273,7 +273,7 @@ If you want to train fresh models on the dataset instead of using the pre-traine
 **Train the Orbit Classifier:**
 ```
 Open: Model_Training_Files/Orbital_Classifier_TrainingFile.ipynb
-Set Kernel: Python (FINAL_POSE_ESTIMATION)
+Set Kernel: Python (MLP_Models)
 Run All Cells
 ```
 - Input: `dataset/processed_dataset/merged_dataset_train.csv`
@@ -282,7 +282,7 @@ Run All Cells
 **Train the Periodic Orbit Mapper:**
 ```
 Open: Model_Training_Files/periodic_orbit_mapper_TrainingFile.ipynb
-Set Kernel: Python (FINAL_POSE_ESTIMATION)
+Set Kernel: Python (MLP_Models)
 Run All Cells
 ```
 - Input: `dataset/processed_dataset/merged_dataset_train.csv`
@@ -356,12 +356,6 @@ All output files are saved in the `outputs/` folder after running the main noteb
 
 ---
 
-## 🔮 Upcoming Modules
-
-- [ ] **Hamiltonian Neural Network (HNN):** Physics-informed propagation of Periodic orbits using energy-conserving Hamiltonian dynamics.
-- [ ] **Validation Notebook:** End-to-end validation of Orbit Mapper outputs via CR3BP trajectory propagation.
-- [ ] **Full Pipeline Notebook:** Single notebook to run the complete pipeline from raw data to validated results.
-
 ---
 
 ## 📋 Requirements
@@ -404,4 +398,4 @@ For questions or contributions, please open an issue or reach out to the project
 
 ---
 
-> **Note:** This project is part of ongoing research in astrodynamics and machine learning. The HNN propagation and validation modules will be added in future updates.
+> **Note:** This project is part of ongoing research in astrodynamics and machine learning.
