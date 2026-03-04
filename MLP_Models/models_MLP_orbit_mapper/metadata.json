@@ -1,0 +1,25 @@
+{
+    "model_name": "PeriodicOrbitFinderMLP",
+    "purpose": "Find Possible Next Nearest Initial Conditions of the Periodic Orbits",
+    "features": [
+        "x",
+        "y",
+        "z",
+        "vx",
+        "vy",
+        "vz",
+        "jacobi"
+    ],
+    "n_features": 7,
+    "epochs_trained": 77,
+    "best_test_loss": 0.3845249581070373,
+    "test_mse": 0.002202158302704748,
+    "test_rmse": 0.04692715954226026,
+    "test_mae": 0.02635233138381437,
+    "training_time_seconds": 720.746892,
+    "n_neighbors": 5,
+    "total_training_pairs": 50000,
+    "train_samples": 40000,
+    "test_samples": 10000,
+    "timestamp": "2026-01-10 13:19:06"
+}
