@@ -1,7 +1,7 @@
 # NN-Search_Cislunar_Periodic_Orbit
 Search of Periodic Orbits in Cislunar Space using Neural Networks 
 
-T5 - Samiksha Gopinath, Dishant Nileshkumar Adesara and Anna Del Tin
+Dishant Nileshkumar Adesara 
 
 In this github repository, the reader can find the following folders:
 - Hamiltonian Neural Network, containing two subfolders, First Version and Second Version, with the two different implemented models
